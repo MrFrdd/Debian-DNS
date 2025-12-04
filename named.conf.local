@@ -1,0 +1,9 @@
+zone "ISIKAN SESUAI DOMAIN NAME ANDA.com" {
+    type master;
+    file "/etc/bind/db.domain"; //'Domain' pada file db.domain kalian isikan nama domain anda saja tidak perlu .com
+};
+
+zone "3.oktet.pertama.in.addr.arpa" //Hanya saja penulisannya dibalik contoh, 192.168.1.1 menjadi 1.168.192 {
+    type master;
+    file "/etc/bind/db.192";
+};

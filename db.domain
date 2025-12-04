@@ -1,0 +1,19 @@
+//Buat file db.domain pada /etc/bind/
+//Lalu isikan kode dibawah ini sesuai setting anda
+
+;
+; BIND data file for local loopback interface
+;
+$TTL    604800
+@       IN      SOA     domainanda.com. root.domainanda.com. (
+                        2               ; Serial
+                        604800          ; Refresh
+                        86400           ; Retry
+                        2419200         ; Expire
+                        604800 )        ; Negative Cache TTL
+;
+@       IN      NS      domainanda.com.
+@       IN      A       Isikan ip statis Debian anda
+WWW     IN      A       Isikan ip statis Debian anda
+main    IN      A       Isikan ip statis Debian anda
+ftp     IN      A       Isikan ip statis Debian anda

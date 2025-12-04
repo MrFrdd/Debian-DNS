@@ -1,0 +1,16 @@
+//Buat file db.192 di directory /etc/bind/
+//Lalukan isi kode dibawah ini sesuai settingan anda
+
+;
+; BIND reverse data file for local loopback interface
+;
+$TTL    604800
+@       IN      SOA         domainanda.com. root.domainanda.com. (
+                            1                   ; Serial
+                            604800              ; Refresh
+                            86400               ; Retry
+                            2419200             ; Expire
+                            604800 )            ; Negative Cache TTL
+;
+@       IN      NS          domainanda.com.
+101     IN      PTR         domainanda.com. //ganti 101 menjadi ip belakang anda
